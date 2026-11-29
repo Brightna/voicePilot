@@ -1,3 +1,4 @@
+
 import re
 
 from speech.recognition import (
@@ -8,6 +9,12 @@ from speech.recognition import (
 
 
 WAKE_WORD = "피코야"
+
+WAKE_VARIANTS = {
+    WAKE_WORD,
+    "피꼬야",
+    "삐코야"
+}
 
 
 def normalize_wake_word(text):
@@ -20,7 +27,7 @@ def normalize_wake_word(text):
 def detect_wake_word(text):
     normalized = normalize_wake_word(text)
 
-    return normalized == WAKE_WORD
+    return normalized in WAKE_VARIANTS
 
 
 def wait_for_wake_word():
