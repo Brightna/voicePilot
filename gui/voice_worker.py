@@ -1,3 +1,4 @@
+
 import time
 
 from PySide6.QtCore import QThread, Signal
@@ -38,56 +39,68 @@ class VoiceWorker(QThread):
                 if not detect_wake_word(text):
                     continue
 
-                # 2. 명령어 듣기
                 # 2. 명령어 듣기 준비
                 self.state_changed.emit("listening")
                 self.message_changed.emit("잠시만요!")
-
-                # 1초간 준비 시간
                 time.sleep(1)
 
-                if self.isInterruptionRequested():
-                    break
+                # 3. 명령어 녹음 및 재시도
+                for attempt in range(3):
 
-                #명령어 녹음 시작
-                self.message_changed.emit("말씀하세요!")
-                audio = record_audio(5)
+                    if self.isInterruptionRequested():
+                        return
 
-                if self.isInterruptionRequested():
-                    break
+                    self.state_changed.emit("listening")
+                    self.message_changed.emit("말씀하세요!")
 
-                # 3. 음성 인식 및 명령 분석
-                self.state_changed.emit("thinking")
-                self.message_changed.emit("생각 중...")
+                    audio = record_audio(5)
 
-                text = transcribe_audio(audio, "base")
+                    if self.isInterruptionRequested():
+                        return
 
-                # 음성 종료 명령
-                if "종료" in text:
-                    self.message_changed.emit("다음에 또 만나요!")
-                    time.sleep(1)
-                    self.exit_requested.emit()
-                    return
+                    self.state_changed.emit("thinking")
+                    self.message_changed.emit("생각 중...")
 
-                command = parse_command(text)
+                    text = transcribe_audio(audio, "base")
 
-                if self.isInterruptionRequested():
-                    break
+                    print("명령어 인식 결과:", repr(text))
 
-                # 4. 명령 실행
-                if command["type"] == "unknown":
-                    self.message_changed.emit(
-                        "잘 이해하지 못했어요."
-                    )
-                else:
+                    if self.isInterruptionRequested():
+                        return
+
+                    # 음성 종료 명령
+                    if "종료" in text:
+                        self.message_changed.emit("다음에 또 만나요!")
+                        time.sleep(1)
+                        self.exit_requested.emit()
+                        return
+
+                    command = parse_command(text)
+
+                    # 인식 실패 시 재녹음
+                    if not text.strip() or command["type"] == "unknown":
+
+                        if attempt < 2:
+                            self.state_changed.emit("listening")
+                            self.message_changed.emit(
+                                "다시 말씀해 주세요!"
+                            )
+                            time.sleep(1.5)
+                            continue
+
+                        self.message_changed.emit(
+                            "피코를 다시 불러 주세요!"
+                        )
+                        break
+
+                    # 4. 명령 실행
                     result = execute(command)
 
                     if result["success"]:
                         self.state_changed.emit("success")
 
-                    self.message_changed.emit(
-                        result["message"]
-                    )
+                    self.message_changed.emit(result["message"])
+                    break
 
                 # 5. 결과 표시 후 대기
                 for _ in range(20):
