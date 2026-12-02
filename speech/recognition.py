@@ -20,9 +20,8 @@ def load_model(model_size="base"):
 
 
 # 음성 녹음
-def record_audio():
+def record_audio(duration=5):
     samplerate = 16000
-    duration = 5
 
     print(f"{duration}초 동안 말씀해 주세요!")
 
@@ -39,14 +38,19 @@ def record_audio():
     return audio.flatten()
 
 # 녹음된 음성 인식
-def transcribe_audio(audio, model_size="base"):
+def transcribe_audio(audio, model_size="base", mode="command"):
     whisper_model = load_model(model_size)
+
+    if mode == "wake":
+        prompt = "피코야"
+    else:
+        prompt = "계산기, 크롬, 메모장, 파일 탐색기, 바탕화면, 다운로드, 문서, 실행, 검색"
 
     segments, info = whisper_model.transcribe(
         audio,
         language="ko",
         beam_size=5,
-        initial_prompt="계산기, 크롬, 메모장, 파일 탐색기, 바탕화면, 다운로드, 문서, 실행, 검색"
+        initial_prompt=prompt
     )
 
     text = ""
@@ -56,12 +60,11 @@ def transcribe_audio(audio, model_size="base"):
 
     return text.strip()
 
-
 # 기본 음성 인식
 def listen():
     try:
         audio = record_audio()
-        text = transcribe_audio(audio, "base")
+        text = transcribe_audio(audio, "base", mode="wake")
 
         print("인식 결과:", text)
 
