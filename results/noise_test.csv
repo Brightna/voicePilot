@@ -1,0 +1,15 @@
+﻿stage,stage_trial,recognized_text,condition,asr_s,parsed_type,wake_accepted,outcome,request_success,control_s,post_record_s,total_s
+wake,1,,unknown_condition,,,0,명령 단계 미진입,,,,
+wake,2,"마요드, 마요드, 마요드,",unknown_condition,,,0,명령 단계 미진입,,,,
+wake,3,잊고 out,unknown_condition,,,0,명령 단계 미진입,,,,
+wake,4,피코야,unknown_condition,,,1,명령 단계 진입,,,,
+command,1,"다운로드, 모니터를",abnormal_input,2.202,unknown,,차단,,,,
+command,2,,abnormal_input,4.533,unknown,,차단,,,,
+command,3,,abnormal_input,3.602,unknown,,차단,,,,
+wake,5,피꼬야,unknown_condition,,,1,명령 단계 진입,,,,
+command,4,,abnormal_input,0.536,unknown,,차단,,,,
+command,5,메모장 실행해줘,noise_normal_assumed,0.502,open_app,,요청 성공,1,1.656,2.159,7.712
+wake,6,"자, 자, 자, 자, 자, 자, 자",unknown_condition,,,0,명령 단계 미진입,,,,
+wake,7,피쿄야,unknown_condition,,,0,명령 단계 미진입,,,,
+wake,8,피꼬야,unknown_condition,,,1,명령 단계 진입,,,,
+command,6,메모장 실행해줘,noise_normal_assumed,0.644,open_app,,요청 성공,1,1.681,2.326,7.998

@@ -1,0 +1,9 @@
+﻿trial,expected_text,recognized_text,asr_s,parsed_type,parsed_name,parsed_folder,parser_blocked,request_success,control_s,post_record_s,total_s,message
+1,오늘 날씨가 좋네,오늘 날씨가 좋네,0.625,unknown,,,1,,,,,
+2,검색해줘,검색해도,0.634,unknown,,,1,,,,,
+3,메모장을 샀어,메모장을 샀어,0.643,unknown,,,1,,,,,
+4,계산기 켜지 마,배상기 켜지마,0.599,unknown,,,1,,,,,
+5,계산기 켜지 마,계산기 켜지 마,0.619,unknown,,,1,,,,,
+6,크롬 실행하지 마,크롬 실행 하지마,0.652,unknown,,,1,,,,,
+7,바탕화면에 있는 없는파일 열어줘,"바탕화면에, 없는 파일 열어줘",0.707,open_file,"바탕화면에, 없는",,0,0,0,0.708,6.427,지원하지 않는 폴더: 
+8,바탕화면에 있는 없는파일 열어줘,바탕화면에 있는 없는 파일 열어주,0.593,unknown,,,1,,,,,

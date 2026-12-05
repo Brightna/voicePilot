@@ -1,0 +1,11 @@
+﻿function,trial,expected_text,recognized_text,parsed_type,parsed_target,text_match,type_match,target_match,parser_blocked,request_success,intended_request_success,asr_s,control_s,post_record_s,total_s,message
+open_app,1,메모장 실행해줘,메모장 실행해줘,open_app,notepad,1,1,1,0,1,1,0.616,1.657,2.275,7.931,notepad 실행 요청 완료
+open_app,2,메모장 실행해줘,메모장 실행해줘,open_app,notepad,1,1,1,0,1,1,0.631,1.664,2.295,7.991,notepad 실행 요청 완료
+open_app,3,메모장 실행해줘,메모장 실행해줘,open_app,notepad,1,1,1,0,1,1,0.634,1.666,2.3,7.956,notepad 실행 요청 완료
+web_search,1,인공지능 검색해줘,인공지는 검색해줘,web_search,인공지는,0,1,0,0,1,0,0.636,3.014,3.652,9.292,'인공지는' 웹 검색 요청 완료
+web_search,2,인공지능 검색해줘,인공지는 검색해줘,web_search,인공지는,0,1,0,0,1,0,0.538,2.999,3.538,9.099,'인공지는' 웹 검색 요청 완료
+web_search,3,인공지능 검색해줘,인공지능 검색해줘,web_search,인공지능,1,1,1,0,1,1,0.564,3.001,3.565,9.071,'인공지능' 웹 검색 요청 완료
+open_file,1,바탕화면에 있는 사과 파일 열어줘,바탕화면에 있는 사과 파일 열어줘,open_file,desktop/사과,1,1,1,0,1,1,0.701,2.021,2.725,8.382,파일 열기 요청 완료: 사과.txt
+open_file,2,바탕화면에 있는 사과 파일 열어줘,바탕화면에 있는 사곱 파일 열어줘,open_file,desktop/사곱,0,1,0,0,0,0,0.681,0.081,0.762,6.52,'사곱' 파일을 찾을 수 없습니다.
+open_file,3,바탕화면에 있는 사과 파일 열어줘,바탕화면에 있는 사과 파일 열어줘,open_file,desktop/사과,1,1,1,0,1,1,0.662,1.911,2.574,8.226,파일 열기 요청 완료: 사과.txt
+open_file,4,바탕화면에 있는 사과 파일 열어줘,바탕화면에 있는 사과 파일 열어줘,open_file,desktop/사과,1,1,1,0,1,1,0.676,1.929,2.606,8.282,파일 열기 요청 완료: 사과.txt

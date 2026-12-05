@@ -1,0 +1,8 @@
+﻿condition,trial,recognized_text,asr_s,parsed_type,parsed_target,parser_blocked,request_success,control_s,post_record_s,total_s,message,included_in_main_analysis
+pause_2s,1,"메모장, 열어줘",0.674,open_app,notepad,0,1,1.67,2.346,7.993,notepad 실행 요청 완료,1
+pause_2s,2,"메모장, 열어줘",0.532,open_app,notepad,0,1,1.659,2.191,7.763,notepad 실행 요청 완료,1
+pause_5s,1,메모장,0.665,unknown,,1,,,,,,1
+pause_5s,2,메모장,0.62,unknown,,1,,,,,,1
+automatic_retry,1,,0.662,unknown,,1,,,,,,0
+multiple_commands,1,"메모장 열어줘, 계산기 열어줘",0.57,open_file,"메모장 열어줘, 계산기 (folder=empty)",0,0,0,0.571,6.193,지원하지 않는 폴더: ,1
+multiple_commands,2,"메모장 열어주, 계산기 열어주",0.557,unknown,,1,,,,,,1
