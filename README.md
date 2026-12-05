@@ -224,3 +224,6 @@ python mic_test.py
 ## 11. 라이선스
 
 본 프로젝트는 [MIT License](LICENSE)를 따릅니다. 사용한 외부 라이브러리는 각각의 라이선스를 따릅니다.
+
+사용한 외부 오픈소스의 버전, 출처 및 라이선스는
+[외부 오픈소스 및 라이선스](docs/third_party_licenses.md)를 참고하십시오.
