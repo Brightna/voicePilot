@@ -1,0 +1,26 @@
+* 6c6b3c0 (HEAD -> main, origin/main, origin/HEAD) Document third-party open source licenses
+* d81331a (origin/feature/speech, feature/speech) Update README for final VoicePilot project
+* 52cc283 Add integrated system performance and stability experiments
+* 070c967 Fix recording duration parameter compatibility
+* 727c945 Improve wake word detection with pronunciation variants
+* f6335e1 Add automatic retry for unrecognized voice commands
+* 63fb6da Fix PySide6 dependency formatting
+* 192296e Implement PICO desktop assistant GUI and voice-controlled shutdown
+* d07c183 Implement wake word detection and continuous command execution
+* d25b3b3 Explore RMS-based VAD and extend fixed recording to 5 seconds
+* 70f8a58 Improve rule-based command parsing and evaluate command accuracy
+* d9e4385 Evaluate Korean jamo-based ASR error correction and command accuracy
+* 40ed20c Document ASR baseline and contextual prompting experiments
+* 2cc390d Evaluate contextual effects on ASR performance
+* ad2ecc6 Add ASR dataset experiments and baseline performance analysis
+* 0237a3e Complete VoicePilot MVP integration
+*   927fc9d Merge control module into speech branch
+|\  
+| * 96b373b (origin/feature/control) docs: document PC control module
+| * f73044a feat: implement PyAutoGUI PC control
+* | 4fc4040 Improve speech recognition and command parser
+* | 553ff24 feat: 음성 명령어 피싱 및 모듈 구조 정리
+* | c7e493b Implement speech recognition
+|/  
+* c7d8691 Add MIT License to the project
+* 29b9490 Initial commit

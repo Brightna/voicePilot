@@ -227,3 +227,11 @@ python mic_test.py
 
 사용한 외부 오픈소스의 버전, 출처 및 라이선스는
 [외부 오픈소스 및 라이선스](docs/third_party_licenses.md)를 참고하십시오.
+
+## 12. 개발 및 협업 기록
+
+- [팀원별 역할 및 GitHub 협업 기록](docs/collaboration.md)
+- [개발 일정 및 문제 해결 과정](docs/development_log.md)
+- [작성자별 커밋 기록](docs/git_contributors.txt)
+- [브랜치 및 병합 기록](docs/git_graph.txt)
+- [전체 개발 이력](docs/git_history.txt)

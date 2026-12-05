@@ -1,0 +1,24 @@
+2026-11-05 | Brightna | 29b9490 | Initial commit
+2026-11-05 | Brightna | c7d8691 | Add MIT License to the project
+2026-11-14 | minkyeong | f73044a | feat: implement PyAutoGUI PC control
+2026-11-16 | Brightna | c7e493b | Implement speech recognition
+2026-11-16 | Brightna | 553ff24 | feat: 음성 명령어 피싱 및 모듈 구조 정리
+2026-11-16 | minkyeong | 96b373b | docs: document PC control module
+2026-11-17 | Brightna | 4fc4040 | Improve speech recognition and command parser
+2026-11-24 | Brightna | 927fc9d | Merge control module into speech branch
+2026-11-24 | Brightna | 0237a3e | Complete VoicePilot MVP integration
+2026-11-25 | Brightna | ad2ecc6 | Add ASR dataset experiments and baseline performance analysis
+2026-11-25 | Brightna | 2cc390d | Evaluate contextual effects on ASR performance
+2026-11-25 | Brightna | 40ed20c | Document ASR baseline and contextual prompting experiments
+2026-11-28 | Brightna | d9e4385 | Evaluate Korean jamo-based ASR error correction and command accuracy
+2026-11-29 | Brightna | 70f8a58 | Improve rule-based command parsing and evaluate command accuracy
+2026-11-29 | Brightna | d25b3b3 | Explore RMS-based VAD and extend fixed recording to 5 seconds
+2026-11-29 | Brightna | d07c183 | Implement wake word detection and continuous command execution
+2026-11-29 | Brightna | 192296e | Implement PICO desktop assistant GUI and voice-controlled shutdown
+2026-11-29 | Brightna | 63fb6da | Fix PySide6 dependency formatting
+2026-11-29 | Brightna | f6335e1 | Add automatic retry for unrecognized voice commands
+2026-11-29 | Brightna | 727c945 | Improve wake word detection with pronunciation variants
+2026-12-02 | Brightna | 070c967 | Fix recording duration parameter compatibility
+2026-12-05 | minkyeong | 52cc283 | Add integrated system performance and stability experiments
+2026-12-05 | minkyeong | d81331a | Update README for final VoicePilot project
+2026-12-05 | Brightna | 6c6b3c0 | Document third-party open source licenses
