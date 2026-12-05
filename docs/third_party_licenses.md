@@ -15,7 +15,7 @@ VoicePilot은 MIT License를 따릅니다.
 | SoundDevice | 0.5.6 | 마이크 음성 입력 | MIT | https://github.com/spatialaudio/python-sounddevice |
 | Faster-Whisper | 1.2.1 | 음성 인식 | MIT | https://github.com/SYSTRAN/faster-whisper |
 | PyAutoGUI | 0.9.54 | PC 자동 제어 | BSD-3-Clause | https://github.com/asweigart/pyautogui |
-| Pyperclip | 1.11.0 | 클립보드 텍스트 처리 | BSD | https://github.com/asweigart/pyperclip |
+| Pyperclip | 1.11.0 | 클립보드 텍스트 처리 | BSD-3-Clause | https://github.com/asweigart/pyperclip |
 | PySide6 | 6.12.0 | 데스크톱 GUI 구현 | LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only | https://github.com/pyside/pyside-setup |
 
 ## 3. 세부 라이선스 사항
